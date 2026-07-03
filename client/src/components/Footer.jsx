@@ -26,18 +26,15 @@ const Footer = () => {
 
         {/* Socials */}
         <div>
-          <h3 className="text-lg font-semibold mb-4">Follow Us</h3>
           <ul className="space-y-2">
-            <li><a href="#" target="_blank" className="hover:underline">GitHub</a></li>
-            <li><a href="#" target="_blank" className="hover:underline">LinkedIn</a></li>
-            <li><a href="#" target="_blank" className="hover:underline">Twitter</a></li>
+            <li><a href="https://github.com/RENEZERK" target="_blank" className="hover:underline">GitHub</a></li>
+            <li><a href="www.linkedin.com/in/rishit-balaji-06905841b" target="_blank" className="hover:underline">LinkedIn</a></li>
           </ul>
         </div>
 
         {/* Developer */}
         <div>
           <h3 className="text-lg font-semibold mb-4">Developer</h3>
-          <p>Developed By <a href="https://ankitjha.vercel.app" className="underline text-blue-400" target="_blank">Ankit Jha</a></p>
           <p className="mt-2 text-sm text-gray-400">© {new Date().getFullYear()} All Rights Reserved.</p>
         </div>
       </div>
